@@ -1,0 +1,62 @@
+show_id,genre,genre_secondary,certitude,verifie,justification
+dome:380,"Jazz, Musiques du monde",,haute,non,Cheb Mami est un chanteur de raï ; le raï est absent de la liste commune et relève des musiques du monde
+dome:400,"Jazz, Musiques du monde",Variété internationale,haute,non,Assala Nasri : chanteuse syrienne de variété arabe (« l'icône de l'Orient » selon la fiche)
+dome:393,"Jazz, Musiques du monde",,haute,non,Hatim Ammor : chanteur marocain ; concert avec le Paris One World Orchestra
+dome:392,"Jazz, Musiques du monde",,faible,non,"Fiche peu explicite (« Adam, la voix légendaire ») ; même producteur que Assala Nasri (LAFNEMS), spécialisé dans la musique orientale : à vérifier"
+dome:357,Variété française,,haute,non,Gilbert Montagne : chanteur de variété française
+dome:347,Variété française,,haute,non,Bénabar : chanteur de variété française
+dome:387,Variété française,"Rap, Hip-Hop, RnB",moyenne,non,"Yanns : artiste pop-urbain français (« Clic Clic Pan Pan »), univers festif"
+dome:354,Variété française,"Pop, Rock",haute,non,L5 : girl band français issu de Popstars (2001)
+dome:343,Variété française,,haute,non,RFM Party 80 : tournée d'artistes français des années 80
+dome:342,Variété française,,haute,non,"Les Années 80 : Lio, Plastic Bertrand, Partenaire Particulier, Sloane…"
+dome:377,Variété française,,haute,non,"Salut les copains : chanteurs français des années 60-70 (Stone, Isabelle Aubret…)"
+dome:351,Variété internationale,"Pop, Rock",haute,non,Worlds Apart : boys band britannique des années 90
+dome:352,Variété internationale,,moyenne,non,I Gotta Feeling : soirée tubes des années 2000 avec plusieurs artistes
+dome:373,"Electro, Techno",Musique classique,haute,non,"Orchestre symphonique jouant des hymnes électro (Guetta, Avicii, Tiësto)"
+dome:397,"Pop, Rock",Musique classique,haute,non,Hommage symphonique aux Beatles
+dome:394,"Pop, Rock",Musique classique,haute,non,Orchestre symphonique jouant des standards rock
+dome:396,"Pop, Rock",,haute,non,Spectacle hommage à Queen
+dome:378,Comédie musicale,,haute,non,Les Dix Commandements : comédie musicale française
+tce:cirque-le-roux,"Spectacle, Evènement","Danse, Ballet",haute,non,Spectacle de cirque (genre absent de la liste) rangé en « danse » par la salle
+tce:the-amazing-keystone-big-band,"Jazz, Musiques du monde",,haute,non,Big band de jazz rangé dans la rubrique « orchestre » de la salle
+tce:cecile-mclorin-salvant,"Jazz, Musiques du monde",Musique classique,haute,non,Chanteuse de jazz accompagnée d'un trio jazz et d'un orchestre de chambre
+tce:la-folle-soiree-de-l-opera,Opéra et oratorio,,moyenne,non,Soirée d'airs d'opéra rangée en « récital chant »
+tce:ballet-flamenco,"Danse, Ballet","Jazz, Musiques du monde",haute,non,Flamenco : danse et musique traditionnelle espagnole
+accor:paris-basketball-vs-etoile-rouge-de-belgrade--36ad2,,,haute,non,Match de basket : hors périmètre (sport)
+accor:paris-basketball-vs-ldlc-asvel--88b5d,,,haute,non,Match de basket : hors périmètre (sport)
+philharmonie:29368,"Pop, Rock",,haute,non,Cocoon : groupe français de folk-pop
+philharmonie:29489,Musique classique,,haute,non,Œuvre de Boulez par l'Ensemble intercontemporain (musique contemporaine)
+philharmonie:29938,Musique classique,,haute,non,Récital de deux pianistes classiques
+philharmonie:29353,"Electro, Techno",Musique classique,moyenne,non,Pierre Henry : musique concrète / électroacoustique sur orchestre de haut-parleurs
+philharmonie:29392,"Rap, Hip-Hop, RnB","Jazz, Musiques du monde",moyenne,non,Rencontre entre le pianiste Chilly Gonzales et le groupe de rap La Rumeur
+philharmonie:30130,"Pop, Rock","Electro, Techno",moyenne,non,Patti Smith (rock) avec le collectif sonore Soundwalk Collective
+philharmonie:30172,"Spectacle, Evènement",,faible,non,Soirée événementielle sans programme détaillé dans l'agenda : à vérifier
+philharmonie:29394,"Jazz, Musiques du monde",,haute,non,Avishai Cohen : contrebassiste de jazz
+philharmonie:29491,Musique classique,,haute,non,Œuvre de Heinz Holliger par l'Ensemble intercontemporain
+philharmonie:29206,Musique classique,,haute,non,"Daniil Trifonov et les Berliner Barock Solisten : Mozart, Beethoven, C. P. E. Bach"
+philharmonie:29286,Musique classique,,haute,non,Sonates en trio par des musiciens baroques
+philharmonie:29395,"Jazz, Musiques du monde","Soul, Funk",haute,non,José James : chanteur de jazz et soul
+philharmonie:29358,"Jazz, Musiques du monde",,haute,non,Célia Kameni : programme « Eleanora » autour de Billie Holiday
+philharmonie:29369,"Jazz, Musiques du monde",,haute,non,Dee Dee Bridgewater : chanteuse de jazz
+philharmonie:29498,Musique classique,,haute,non,Création contemporaine par l'Ensemble intercontemporain
+accor:disney-worlds-collide-concert-tour--92163,Musique de films,"Famille, Jeune public",haute,non,Concert de musiques de films Disney (aucun libellé de genre sur le site)
+accor:santana--37bed,"Pop, Rock","Jazz, Musiques du monde",haute,non,Carlos Santana : rock latin (aucun libellé de genre sur le site)
+dome:371,K-pop,,haute,non,Soirée K-pop rangée en « Spectacle » par la salle
+dome:395,"Magie, Illusion",,haute,non,Festival de magie rangé en « Spectacle » par la salle
+dome:370,Variété internationale,"Spectacle, Evènement",haute,non,Spectacle hommage à Michael Jackson
+dome:356,Humour,,moyenne,non,"Comédie de théâtre avec Michèle Laroque et Kad Merad (le théâtre est absent de la liste, rattaché à Humour)"
+accor:2026-27-aespa-live-toursynkcomplaexity--ccab2,K-pop,Variété internationale,haute,non,aespa : groupe de K-pop rangé en « variété internationale » par la salle
+lsm:20-000-sons-sous-les-mers-atelier-seinelab,"Famille, Jeune public",,moyenne,non,Atelier SeineLab (éveil musical) : public familial
+lsm:histoires-en-sons-et-en-mouvements-atelier-seinelab,"Famille, Jeune public",,moyenne,non,Atelier SeineLab de création sonore : public familial
+lsm:insula-combo-concert-classique-paper-art,Musique classique,,moyenne,non,Formule concert classique (Insula orchestra) + atelier
+lsm:insula-combo-recital-de-piano-initiation-au-yoga,Musique classique,,moyenne,non,Formule récital de piano + atelier
+lsm:insula-combo-concert-symphonique-atelier-linogravure,Musique classique,,moyenne,non,Formule concert symphonique + atelier
+lsm:insula-combo-spectacle-symphonique-atelier-cyanotype,Musique classique,,moyenne,non,Formule spectacle symphonique + atelier
+lsm:insula-combo-repetition-symphonique-initiation-au-yoga,Musique classique,,moyenne,non,Formule répétition symphonique + atelier
+lsm:flow-experience-piano-yoga-yaron-herman-stephanie-cunico-3,"Spectacle, Evènement","Jazz, Musiques du monde",moyenne,non,Séance piano live (Yaron Herman) et yoga : format hybride
+lsm:finale-internationale-eloquentia-2027,"Spectacle, Evènement",,moyenne,non,Concours d'éloquence : événement hors musique
+lsm:elle-pulse-2027-pass-1-jour,Festival,,moyenne,non,ELLE Pulse : rassemblement sur plusieurs jours (rencontres et concerts) ; ce pass sert de référence pour l'événement
+lsm:elle-pulse-2027-blind-pass,,,haute,non,Autre formule de pass du même événement ELLE Pulse : exclue pour ne pas le compter deux fois
+lsm:elle-pulse-2027-pass-3-jours,,,haute,non,Autre formule de pass du même événement ELLE Pulse : exclue pour ne pas le compter deux fois
+lsm:elle-pulse-2027-pass-week-end,,,haute,non,Autre formule de pass du même événement ELLE Pulse : exclue pour ne pas le compter deux fois
+lsm:carte-adherent-26-27,,,haute,non,Carte d'adhérent : produit d'abonnement, pas un spectacle

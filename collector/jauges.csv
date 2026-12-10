@@ -1,0 +1,12 @@
+venue_id,salle,configuration,places_min,places_max,source,note
+lsm,Grande Seine,assis,4000,4000,Sujet du workshop (La Seine Musicale),Configuration tout assis
+lsm,Grande Seine,fosse,4000,6000,Sujet du workshop (La Seine Musicale),"Jusqu'à 6 000 debout selon la configuration"
+lsm,Auditorium,unique,1150,1150,Sujet du workshop (La Seine Musicale),"Auditorium Patrick-Devedjian, sans amplification"
+accor,Accor Arena,assis,3500,16394,https://wikimonde.com/article/Palais_omnisports_de_Paris-Bercy,"Places assises selon la configuration (scène en bout ou centrale)"
+accor,Accor Arena,fosse,18476,20300,https://www.fnacspectacles.com/magazine/concerts/plus-grande-salle-concert-france,"Concert avec fosse debout ; 20 300 en configuration 360°"
+dome,Dôme de Paris,assis,1500,4400,https://www.ledomedeparis.com/mesimages/bibliotheque/CONFIGURATION%20SALLE%20(1).pdf,"Configuration théâtre (1 500 à 3 000) à arène assise (jusqu'à 4 400)"
+dome,Dôme de Paris,fosse,4230,5300,https://www.ledomedeparis.com/mesimages/bibliotheque/CONFIGURATION%20SALLE%20(1).pdf,"2 530 à 4 400 assis + fosse d'environ 1 700 ; maximum 5 300"
+philharmonie,Grande salle Pierre Boulez,assis,2400,2400,https://philharmoniedeparis.fr/en/institution/organize-event,Configuration assise
+philharmonie,Grande salle Pierre Boulez,fosse,2400,3600,https://philharmoniedeparis.fr/en/institution/organize-event,"Configuration debout (3 600 avec les foyers)"
+philharmonie,Salle des concerts - Cité de la musique,unique,650,1600,https://philharmoniedeparis.fr/en/institution/organize-event,Salle modulable : 650 à 1 600 selon l'installation
+tce,Théâtre des Champs-Élysées,unique,1900,1905,https://www.universalis.fr/encyclopedie/theatre-des-champs-elysees/,"Grande salle (1 905 places à l'origine, environ 1 900 aujourd'hui)"

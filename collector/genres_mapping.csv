@@ -1,0 +1,88 @@
+venue_id,raw_label,genre,genre_secondary,confidence,in_scope,note
+dome,Comédie musicale,Comédie musicale,,identique,1,
+dome,Spectacle,"Spectacle, Evènement",,equivalent,1,
+dome,One man show,Humour,,equivalent,1,
+dome,Humour,Humour,,identique,1,
+dome,Concert,,,a_classer,1,Libellé trop général : genre à déduire de l'artiste
+tce,opera-mis-en-scene,Opéra et oratorio,,equivalent,1,
+tce,opera-en-concert,Opéra et oratorio,,equivalent,1,
+tce,opera,Opéra et oratorio,,equivalent,1,
+tce,musique-sacree,Opéra et oratorio,Musique classique,choix_equipe,1,Répertoire sacré (oratorios, messes, requiems) rattaché à Opéra et oratorio
+tce,orchestre,Musique classique,,equivalent,1,
+tce,recital-piano,Musique classique,,equivalent,1,
+tce,recital-chant,Musique classique,Opéra et oratorio,choix_equipe,1,Récital lyrique : classique en principal
+tce,musique-de-chambre,Musique classique,,equivalent,1,
+tce,concert,Musique classique,,choix_equipe,1,Rubrique générique d'une salle classique
+tce,danse,"Danse, Ballet",,equivalent,1,
+tce,en-famille,"Famille, Jeune public",,equivalent,1,
+accor,RAP HIP-HOP SLAM,"Rap, Hip-Hop, RnB",,equivalent,1,
+accor,VARIETE FRANÇAISE,Variété française,,identique,1,
+accor,VARIETE INTERNATIONALE,Variété internationale,,identique,1,
+accor,HARD METAL,"Hard Rock, Metal",,equivalent,1,
+accor,POP ROCK,"Pop, Rock",,equivalent,1,
+accor,ROCK,"Pop, Rock",,equivalent,1,
+accor,POP,"Pop, Rock",,equivalent,1,
+accor,ELECTRO,"Electro, Techno",,equivalent,1,
+accor,HUMOUR,Humour,,identique,1,
+accor,SPECTACLE,"Spectacle, Evènement",,equivalent,1,
+accor,BASKET,,,hors_perimetre,0,Sport : hors de la liste des genres
+accor,BASKETBALL,,,hors_perimetre,0,Sport : hors de la liste des genres
+accor,POP ROCK FOLK,"Pop, Rock",,equivalent,1,
+philharmonie,Ciné-concert,Ciné-concert,,identique,1,
+philharmonie,Concert,,,a_classer,1,Libellé général : classique, jazz ou pop selon l'artiste
+philharmonie,Concert avec images,Musique classique,Ciné-concert,choix_equipe,1,Concert accompagné de projections
+philharmonie,Concert en famille,"Famille, Jeune public",Musique classique,equivalent,1,
+philharmonie,Concert en famille – Nouveaux récits,"Famille, Jeune public",Musique classique,equivalent,1,
+philharmonie,Concert sur instruments du Musée,Musique classique,,choix_equipe,1,Petit format au Musée de la musique
+philharmonie,Concert symphonique,Musique classique,,equivalent,1,
+philharmonie,Concert vocal,Musique classique,Opéra et oratorio,choix_equipe,1,Répertoire vocal : classique en principal
+philharmonie,Concert – Compositrices d'hier,Musique classique,,equivalent,1,
+philharmonie,Concert-promenade au Musée,Musique classique,,choix_equipe,1,Petit format au Musée de la musique
+philharmonie,Conte musical,"Famille, Jeune public",,equivalent,1,
+philharmonie,Master-classe,Conférence,,choix_equipe,1,Format pédagogique rattaché à Conférence
+philharmonie,Musique de chambre,Musique classique,,equivalent,1,
+philharmonie,Musique de chambre – Compositrices d'hier,Musique classique,,equivalent,1,
+philharmonie,Opéra en concert,Opéra et oratorio,,equivalent,1,
+philharmonie,Performance,"Spectacle, Evènement",,choix_equipe,1,Format hybride (performance)
+philharmonie,Récital,Musique classique,,equivalent,1,
+philharmonie,Récital piano,Musique classique,,equivalent,1,
+philharmonie,Récital vocal,Musique classique,Opéra et oratorio,equivalent,1,
+philharmonie,Spectacle,"Spectacle, Evènement",,equivalent,1,
+philharmonie,Spectacle en famille,"Famille, Jeune public",,equivalent,1,
+accor,ATHLETISME,,,hors_perimetre,0,Sport : hors de la liste des genres
+accor,GYMNASTIQUE,,,hors_perimetre,0,Sport : hors de la liste des genres
+accor,HANDBALL,,,hors_perimetre,0,Sport : hors de la liste des genres
+accor,HOCKEY SUR GLACE,,,hors_perimetre,0,Sport : hors de la liste des genres
+accor,JUDO,,,hors_perimetre,0,Sport : hors de la liste des genres
+accor,KART,,,hors_perimetre,0,Sport : hors de la liste des genres
+accor,CONCERT JEUNE PUBLIC,"Famille, Jeune public",,equivalent,1,
+accor,MUSIQUE CLASSIQUE,Musique classique,,identique,1,
+accor,MUSIQUE ELECTRONIQUE,"Electro, Techno",,equivalent,1,
+accor,ONE (WO)MAN SHOW,Humour,,equivalent,1,
+accor,RAP,"Rap, Hip-Hop, RnB",,equivalent,1,
+accor,RAP HIP HOP,"Rap, Hip-Hop, RnB",,equivalent,1,
+accor,RNB SOUL FUNK DISCO,"Soul, Funk","Rap, Hip-Hop, RnB",choix_equipe,1,RnB rattaché à Soul/Funk en principal
+accor,VARIETE ET CHANSON FRANCAISE,Variété française,,identique,1,
+lsm,Ciné-concert,Ciné-concert,,identique,1,Genre attribué par La Seine Musicale
+lsm,Comédie musicale,Comédie musicale,,identique,1,Genre attribué par La Seine Musicale
+lsm,Conférence,Conférence,,identique,1,Genre attribué par La Seine Musicale
+lsm,"Danse, Ballet","Danse, Ballet",,identique,1,Genre attribué par La Seine Musicale
+lsm,"Electro, Techno","Electro, Techno",,identique,1,Genre attribué par La Seine Musicale
+lsm,"Famille, Jeune public","Famille, Jeune public",,identique,1,Genre attribué par La Seine Musicale
+lsm,Festival,Festival,,identique,1,Genre attribué par La Seine Musicale
+lsm,Gaming,Gaming,,identique,1,Genre attribué par La Seine Musicale
+lsm,"Hard Rock, Metal","Hard Rock, Metal",,identique,1,Genre attribué par La Seine Musicale
+lsm,Humour,Humour,,identique,1,Genre attribué par La Seine Musicale
+lsm,"Jazz, Musiques du monde","Jazz, Musiques du monde",,identique,1,Genre attribué par La Seine Musicale
+lsm,K-pop,K-pop,,identique,1,Genre attribué par La Seine Musicale
+lsm,"Magie, Illusion","Magie, Illusion",,identique,1,Genre attribué par La Seine Musicale
+lsm,Musique classique,Musique classique,,identique,1,Genre attribué par La Seine Musicale
+lsm,Musique de films,Musique de films,,identique,1,Genre attribué par La Seine Musicale
+lsm,Opéra et oratorio,Opéra et oratorio,,identique,1,Genre attribué par La Seine Musicale
+lsm,"Pop, Rock","Pop, Rock",,identique,1,Genre attribué par La Seine Musicale
+lsm,"Rap, Hip-Hop, RnB","Rap, Hip-Hop, RnB",,identique,1,Genre attribué par La Seine Musicale
+lsm,Reggae,Reggae,,identique,1,Genre attribué par La Seine Musicale
+lsm,"Soul, Funk","Soul, Funk",,identique,1,Genre attribué par La Seine Musicale
+lsm,"Spectacle, Evènement","Spectacle, Evènement",,identique,1,Genre attribué par La Seine Musicale
+lsm,Variété française,Variété française,,identique,1,Genre attribué par La Seine Musicale
+lsm,Variété internationale,Variété internationale,,identique,1,Genre attribué par La Seine Musicale
