@@ -7,11 +7,3 @@
 *.tsbuildinfo
 .env*
 **/.vercel/
-
-# Données collectées : pages archivées des salles et base de relevés.
-# Non publiées (dépôt public) : leur diffusion demanderait l'accord des salles.
-data/
-web/data/dashboard.json
-
-# Tâche planifiée macOS : chemins propres à chaque ordinateur
-collector/com.scenearmonie.collect.plist

@@ -1,0 +1,36 @@
+== dome (2026-12-10T22:09:23)
+   27 spectacles, 56 représentations, 29 requêtes
+== tce (2026-12-10T22:10:50)
+  rubriques : concert, danse, en-famille, musique-de-chambre, musique-sacree, opera, opera-en-concert, opera-mis-en-scene, orchestre, recital-chant, recital-piano
+   125 spectacles, 187 représentations, 138 requêtes
+== accor (2026-12-10T22:19:21)
+   8 spectacles, 20 représentations, 49 requêtes
+== philharmonie (2026-12-10T22:21:52)
+  agenda lu jusqu'au 2027-03-07 (1 clics « Jours suivants »)
+   99 spectacles, 120 représentations, 3 requêtes
+
+Genres choisis par l'IA appliqués : 25
+
+Libellés de genre absents de genres_mapping.csv :
+  - philharmonie: Ciné-concert
+  - philharmonie: Concert
+  - philharmonie: Concert avec images
+  - philharmonie: Concert en famille
+  - philharmonie: Concert en famille – Nouveaux récits
+  - philharmonie: Concert sur instruments du Musée
+  - philharmonie: Concert symphonique
+  - philharmonie: Concert vocal
+  - philharmonie: Concert – Compositrices d'hier
+  - philharmonie: Concert-promenade au Musée
+  - philharmonie: Conte musical
+  - philharmonie: Master-classe
+  - philharmonie: Musique de chambre
+  - philharmonie: Musique de chambre – Compositrices d'hier
+  - philharmonie: Opéra en concert
+  - philharmonie: Performance
+  - philharmonie: Récital
+  - philharmonie: Récital piano
+  - philharmonie: Récital vocal
+  - philharmonie: Spectacle
+  - philharmonie: Spectacle en famille
+Export : 218 spectacles à venir -> web/data/dashboard.json

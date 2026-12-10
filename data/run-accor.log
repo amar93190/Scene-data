@@ -1,0 +1,22 @@
+== accor (2026-12-10T22:22:20)
+  79 événements chargés en faisant défiler la programmation
+   79 spectacles, 116 représentations, 16 requêtes
+
+Genres choisis par l'IA appliqués : 40
+
+Libellés de genre absents de genres_mapping.csv :
+  - accor: ATHLETISME
+  - accor: CONCERT JEUNE PUBLIC
+  - accor: GYMNASTIQUE
+  - accor: HANDBALL
+  - accor: HOCKEY SUR GLACE
+  - accor: JUDO
+  - accor: KART
+  - accor: MUSIQUE CLASSIQUE
+  - accor: MUSIQUE ELECTRONIQUE
+  - accor: ONE (WO)MAN SHOW
+  - accor: RAP
+  - accor: RAP HIP HOP
+  - accor: RNB SOUL FUNK DISCO
+  - accor: VARIETE ET CHANSON FRANCAISE
+Export : 291 spectacles à venir -> web/data/dashboard.json

@@ -35,16 +35,19 @@ data/
 - `price_snapshot` : la grille de prix complète d'un spectacle à chaque relevé.
 - `run` : journal des collectes (salle, durée, nombre de requêtes, erreurs).
 
-## Données non incluses dans ce dépôt
+## Données
 
-Le dépôt contient le code et la documentation, pas les données collectées : pages archivées
-des salles (`data/raw/`), base des relevés (`data/scene.db`) et export de l'application
-(`web/data/dashboard.json`). Leur diffusion publique demanderait l'accord des salles.
+Le dépôt contient aussi les données du prototype : pages archivées des salles (`data/raw/`,
+preuve de chaque chiffre), base des relevés (`data/scene.db`) et export de l'application
+(`web/data/dashboard.json`). L'app peut donc se lancer directement :
 
-Pour les régénérer :
+```
+cd web && npm install && npm run build && npm run start
+```
+
+Pour un nouveau relevé :
 
 ```
 cd collector && uv sync && uv run playwright install chromium
 uv run collect.py          # relevé des 5 salles (requêtes espacées de 3 s)
-cd ../web && npm install && npm run build && npm run start
 ```

@@ -1,0 +1,10 @@
+== dome (2026-12-10T21:43:22)
+   27 spectacles, 54 représentations, 29 requêtes
+== tce (2026-12-10T21:44:49)
+  rubriques : concert, danse, en-famille, musique-de-chambre, musique-sacree, opera, opera-en-concert, opera-mis-en-scene, orchestre, recital-chant, recital-piano
+   125 spectacles, 187 représentations, 138 requêtes
+== accor (2026-12-10T21:53:21)
+   8 spectacles, 20 représentations, 49 requêtes
+
+Libellés de genre absents de genres_mapping.csv :
+  - accor: POP ROCK FOLK
